@@ -3,7 +3,7 @@ name: CD - Deploy con Git Pull
 on:
   push:
     branches: 
-      - main
+      - develop
 
 jobs:
   deploy:
@@ -21,5 +21,5 @@ jobs:
           key: ${{ secrets.SSH_KEY }}
           script: |
             cd /home/alumno/lemp-sites/eli_tallone/actDevOps
-            git pull origin main
+            git pull origin develop
 
