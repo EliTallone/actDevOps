@@ -20,6 +20,6 @@ jobs:
           username: ${{ secrets.SSH_USER }}
           key: ${{ secrets.SSH_KEY }}
           script: |
-            cd /home/alumno/lemp-sites/eli_tallone/devops_realtest
+            cd /home/alumno/lemp-sites/eli_tallone/actDevOps
             git pull origin main
 
